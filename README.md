@@ -1,0 +1,2 @@
+# Clinical-Laboratory-Sample-Tracking-Data-Reconciliation-Platform
+Clinical Laboratory Sample Tracking &amp; Data Reconciliation Platform simulates a real-world clinical data management system using Python, SQL, and SQLite. It performs specimen tracking, data validation, duplicate detection, missing requisition analysis, reconciliation, KPI reporting, and generates audit-ready reports for healthcare workflows.
